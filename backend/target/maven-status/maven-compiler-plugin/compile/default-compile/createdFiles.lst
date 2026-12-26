@@ -1,0 +1,4 @@
+com\example\poweralert\ApiController.class
+com\example\poweralert\AlertService.class
+com\example\poweralert\PowerMonitor.class
+com\example\poweralert\PowerAlertApplication.class
